@@ -2,7 +2,7 @@
 
 A practical checklist for moving your newsletter and email list from Mailchimp to another platform without losing contacts, breaking automations silently, or hurting your deliverability.
 
-This guide is platform-agnostic. It works whether you migrate from Mailchimp to [LetterBucket](https://letterbucket.com), Substack, Ghost, Buttondown, Kit, Beehiiv, WordPress, or any other email or newsletter platform. The steps that matter — exporting your audience, cleaning your contact list, inventorying automations before they disappear, re-authenticating your sending domain, and testing deliverability — are the same everywhere.
+This guide is platform-agnostic. It works whether you migrate from Mailchimp to [LetterBucket](https://letterbucket.com), Substack, Ghost, Kit, Beehiiv, WordPress, or any other email or newsletter platform. The steps that matter — exporting your audience, cleaning your contact list, inventorying automations before they disappear, re-authenticating your sending domain, and testing deliverability — are the same everywhere.
 
 ## What this guide covers
 

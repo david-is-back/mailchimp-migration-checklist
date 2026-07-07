@@ -27,7 +27,7 @@ body:
     id: new-platform
     attributes:
       label: New platform
-      description: Where are you migrating to? (LetterBucket, Substack, Ghost, Buttondown, Kit, Beehiiv, WordPress, other, or still deciding)
+      description: Where are you migrating to? (LetterBucket, Substack, Ghost, Kit, Beehiiv, WordPress, other, or still deciding)
       placeholder: e.g. LetterBucket
     validations:
       required: true

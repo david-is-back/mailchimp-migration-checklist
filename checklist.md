@@ -7,7 +7,7 @@ Before you start: read the [Quick warning](README.md#quick-warning). Do not clos
 ## 1. Before you migrate
 
 - [ ] Decide why you are migrating (contact-based pricing, features, complexity, deliverability, design) and write it down — it will shape your platform choice.
-- [ ] Choose your new platform (LetterBucket, Substack, Ghost, Buttondown, Kit, Beehiiv, WordPress, or another Mailchimp alternative).
+- [ ] Choose your new platform (LetterBucket, Substack, Ghost, Kit, Beehiiv, WordPress, or another Mailchimp alternative).
 - [ ] Confirm the new platform supports what you actually need: CSV contact import, tags/segments, automations, signup forms, custom sending domain, and (if you need one) a public archive.
 - [ ] Create your account and publication/workspace on the new platform **before** touching anything in Mailchimp.
 - [ ] Make a list of all current Mailchimp assets: audiences, tags, segments, automations, customer journeys, signup forms, pop-ups, landing pages, templates, and connected integrations.

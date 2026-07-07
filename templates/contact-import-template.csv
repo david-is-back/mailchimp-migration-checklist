@@ -1,0 +1,4 @@
+email,first_name,last_name,status,tags,segments,signup_date,source,language
+jane@example.com,Jane,Reader,subscribed,"newsletter,imported",engaged-2026,2024-04-10,signup-form,en
+alex@example.com,Alex,Customer,subscribed,"customer,imported",buyers,2023-11-02,ecommerce-integration,en
+sam@example.com,Sam,Quiet,subscribed,"imported",inactive-12mo,2022-06-20,mailchimp-import,es
